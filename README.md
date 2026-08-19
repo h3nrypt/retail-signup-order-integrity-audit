@@ -43,12 +43,7 @@ Eight business questions were built and validated against this dataset before th
 
 See [`docs/02-completed-queries.md`](docs/02-completed-queries.md) for logic notes on each.
 
-## Next Steps
 
-- [ ] Source a dataset with verified referential/temporal integrity, or obtain a corrected version of this one
-- [ ] Re-run the signup-date audit as the **first** validation step on any new dataset, before any other analysis
-- [ ] Resume the original question set once the customer table passes integrity checks
-- [ ] Consider adding this audit query as a standing pre-analysis checklist item for future portfolio projects
 
 ## Reproducing the Audit
 
